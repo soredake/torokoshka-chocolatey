@@ -9,6 +9,18 @@
 <!-- REMOVE THE squiggles "~" surrounding this (this should not be a code block) -->
 ~~~
 
+## Packages
+
+All packages below were pushed to the Chocolatey Community Repository and are currently awaiting moderation (2026-11-28). Each fulfills a package request from the [package requests repository](https://github.com/chocolatey-community/chocolatey-package-requests).
+
+| Package | Chocolatey.org | Request (RFP) |
+|---|---|---|
+| dploy | https://community.chocolatey.org/packages/dploy | [#1103](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1103) |
+| womic | https://community.chocolatey.org/packages/womic | [#1363](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1363) |
+| night-light | https://community.chocolatey.org/packages/night-light | [#1531](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1531) |
+| internetarchive | https://community.chocolatey.org/packages/internetarchive | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
+| lswitch | https://community.chocolatey.org/packages/lswitch | [#1081](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1081) |
+
 ## Chocolatey Packages Template
 
 This contains Chocolatey packages, both manually and automatically maintained.
