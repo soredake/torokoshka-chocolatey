@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>run-hidden</id>
+    <version>1.4.0</version>
+    <title>run-hidden</title>
+    <authors>stax76</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://github.com/stax76/run-hidden</projectUrl>
+    <projectSourceUrl>https://github.com/stax76/run-hidden</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/run-hidden</packageSourceUrl>
+    <licenseUrl>https://github.com/stax76/run-hidden/blob/master/License.txt</licenseUrl>
+    <docsUrl>https://github.com/stax76/run-hidden/blob/master/Readme.md</docsUrl>
+    <bugTrackerUrl>https://github.com/stax76/run-hidden/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Runs Windows console apps with a hidden console window</summary>
+    <description><![CDATA[Runs Windows console apps like PowerShell with a hidden console window.
+
+The package embeds the 32-bit and 64-bit binaries from the official GitHub releases and shims `run-hidden` onto the `PATH` (architecture picked at install time).
+
+Fulfills [chocolatey-community/chocolatey-package-requests#1529](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1529).
+]]></description>
+    <tags>run-hidden console hidden window cli utility foss</tags>
+    <releaseNotes>https://github.com/stax76/run-hidden/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+    <file src="legal\**" target="legal" />
+  </files>
+</package>

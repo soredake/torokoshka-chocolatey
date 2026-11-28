@@ -1,0 +1,20 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+The binaries have been downloaded from their official release page:
+https://github.com/stax76/run-hidden/releases
+
+1. Download the following binaries:
+   x32: https://github.com/stax76/run-hidden/releases/download/v1.4/run-hidden.exe
+   x64: https://github.com/stax76/run-hidden/releases/download/v1.4/run-hidden64.exe
+2. You can use one of the following methods to obtain the checksum
+   - Use powershell function 'Get-Filehash'
+   - Use chocolatey utility 'checksum.exe'
+
+   checksum type: sha256
+   checksum32: C92BC15B5FDF7A48FAB6CF0F401EB01BB733D95DBD8ECF305F73B5D1C9614EFB
+   checksum64: AE5773EDD55110091CE0141F147F27A23517B35E84CAE79B63B24941CFE322B3
+
+File 'legal/LICENSE.txt' is obtained from:
+https://github.com/stax76/run-hidden/blob/master/License.txt
