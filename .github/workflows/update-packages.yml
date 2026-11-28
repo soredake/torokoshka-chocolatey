@@ -1,0 +1,60 @@
+# Automatic Chocolatey package updates via the Chocolatey AU GitHub Action.
+# https://github.com/marketplace/actions/chocolatey-au
+name: Chocolatey-AU Update
+
+on:
+  schedule:
+    - cron: '30 3 * * *' # daily at 03:30 UTC
+  workflow_dispatch:
+
+# Allows the action to commit updated .nuspec/.ps1 files back to the repository.
+permissions:
+  contents: write
+
+concurrency:
+  group: chocolatey-au-update
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  update:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update packages
+        id: au
+        uses: chocolatey-community/chocolatey-au-action@3.0
+        with:
+          package-paths: |
+            automatic/*
+          # Pushes to chocolatey.org only once the CHOCO_API_KEY repository secret
+          # is set; until then runs only update and commit changes locally.
+          push: ${{ secrets.CHOCO_API_KEY != '' }}
+          api-key: ${{ secrets.CHOCO_API_KEY }}
+          commit-changes: true
+          commit-message: 'chore: apply Chocolatey-AU package updates [skip ci]'
+
+      - name: Write run summary
+        if: always()
+        env:
+          AU_RESULTS: ${{ steps.au.outputs.results }}
+        run: |
+          $lines = @()
+          if ([string]::IsNullOrWhiteSpace($env:AU_RESULTS)) {
+            $lines += 'No update results were reported (the update step may have failed).'
+          }
+          else {
+            foreach ($result in ($env:AU_RESULTS | ConvertFrom-Json)) {
+              $line = "- **$($result.Package)**: $($result.Status)"
+              if ($result.Version) { $line += " (v$($result.Version))" }
+              $lines += $line
+              if ($result.Error) { $lines += "  - Error: $($result.Error)" }
+            }
+          }
+          $lines | Set-Content $env:GITHUB_STEP_SUMMARY
