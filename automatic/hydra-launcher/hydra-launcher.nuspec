@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>hydra-launcher</id>
+    <version>4.4.1</version>
+    <title>Hydra Launcher</title>
+    <authors>Hydra Launcher</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://hydralauncher.gg</projectUrl>
+    <projectSourceUrl>https://github.com/hydralauncher/hydra</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/hydra-launcher</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/hydra-launcher.png</iconUrl>
+    <licenseUrl>https://github.com/hydralauncher/hydra/blob/main/LICENSE</licenseUrl>
+    <docsUrl>https://github.com/hydralauncher/hydra#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/hydralauncher/hydra/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Open-source game launcher with an embedded BitTorrent client</summary>
+    <description><![CDATA[
+Hydra Launcher is an open-source gaming platform created to be the single tool that you need. It is a game launcher with its own embedded BitTorrent client and a self-managed repack scraper.
+
+## Features
+
+* Own embedded BitTorrent client
+* Self-managed repack scraper for games
+* Cross-platform (Windows and Linux)
+* Cloud save sync
+* Achievements tracker for Steam, Epic, GOG, PlayStation, Retroachievements and Ruffle
+* Auto-update and cross-platform cloud save using BitTorrent
+
+## Notes
+
+* This package installs the Windows setup version of Hydra Launcher (not the portable version).
+]]></description>
+    <tags>hydra-launcher games launcher gaming torrent bittorrent foss cross-platform</tags>
+    <releaseNotes>https://github.com/hydralauncher/hydra/releases/tag/v4.4.1</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
