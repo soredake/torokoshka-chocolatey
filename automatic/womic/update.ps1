@@ -32,15 +32,12 @@ function global:au_GetLatest {
   # The download URL - construct from version
   $url32 = "https://wolicheng.com/womic/downloads/WOMicClientSetup$version.exe"
 
-  # Get the checksum
-  $checksum32 = Get-RemoteChecksum -Url $url32 -Algorithm 'sha256'
-
+  # The checksum is computed by Get-RemoteFiles in au_BeforeUpdate, which
+  # downloads the installer into tools/ for embedding and hashes it (sha256).
   return @{
-    Version       = $version
-    URL32         = $url32
-    Checksum32    = $checksum32
-    ChecksumType32 = 'sha256'
-    ReleaseNotes  = "Client version: $version Driver version: 2.1.0.0"
+    Version      = $version
+    URL32        = $url32
+    ReleaseNotes = "Client version: $version Driver version: 2.1.0.0"
   }
 }
 
