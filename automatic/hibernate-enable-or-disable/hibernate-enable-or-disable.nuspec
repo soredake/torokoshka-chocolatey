@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>hibernate-enable-or-disable</id>
+    <version>1.5.0</version>
+    <title>Hibernate Enable or Disable</title>
+    <authors>BlueLife, Velociraptor</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://www.sordum.org/9502/hibernate-enable-or-disable-v1-5/</projectUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/hibernate-enable-or-disable</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/hibernate-enable-or-disable.png</iconUrl>
+    <licenseUrl>https://www.sordum.org/hibernate-enable-or-disable/</licenseUrl>
+    <docsUrl>https://www.sordum.org/9502/hibernate-enable-or-disable-v1-5/</docsUrl>
+    <bugTrackerUrl>https://www.sordum.org/contact/</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Simple portable utility to enable or disable Windows hibernation</summary>
+    <description><![CDATA[
+Hibernate Enable or Disable is a very simple portable freeware to disable or enable hibernation. When hibernation is enabled you can see your hibernation file size on the "Size" button.
+
+## Features
+
+* Enable or disable Windows hibernation with one click
+* Shows the hibernation file (Hiberfil.sys) size
+* Command line support, e.g. `Hibernate.exe /Q` queries the hibernation state (0 = disabled, 1 = enabled)
+* Both 32-bit and 64-bit binaries included
+* Supports minimum, medium, maximum and reduced hibernation file size settings
+
+## Notes
+
+* The package ships the portable version from the official Sordum download (both architectures), not an installer.
+* Changing hibernation settings requires administrator rights.
+]]></description>
+    <tags>hibernate-enable-or-disable hibernate hibernation power admin utility freeware portable</tags>
+    <releaseNotes>https://www.sordum.org/9502/hibernate-enable-or-disable-v1-5/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
