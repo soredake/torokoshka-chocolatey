@@ -26,3 +26,6 @@ ketarin/soluto.xml
 update_vars.ps1
 update_info.xml
 Update-AUPackages.md
+
+# embedded installers are downloaded at update time, never committed
+automatic/*/tools/*.exe

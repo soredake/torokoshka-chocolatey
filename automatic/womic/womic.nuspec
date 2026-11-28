@@ -4,7 +4,7 @@
   <metadata>
     <id>womic</id>
     <title>WO Mic</title>
-    <version>6.4</version>
+    <version>6.4.0</version>
     <authors>Wolicheng</authors>
     <owners>soredake</owners>
     <summary>Turn your phone into a microphone for your computer</summary>
@@ -31,6 +31,7 @@
 - You also need to install the WO Mic app on your phone (Android/iOS)
 - If you have security concerns, check the [WO Mic website](https://wolicheng.com/womic/) for more information
 
+**If the package is out of date please check [Version History](#versionhistory) for the latest submitted version. If you have a question, please ask it in [Chocolatey Community Package Discussions](https://github.com/chocolatey-community/chocolatey-packages/discussions) or raise an issue on the [Chocolatey Community Packages Repository](https://github.com/chocolatey-community/chocolatey-packages/issues) if you have problems with the package. Disqus comments will generally not be responded to.**
 ]]></description>
     <projectUrl>https://wolicheng.com/womic/</projectUrl>
     <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/womic</packageSourceUrl>
@@ -40,9 +41,7 @@
     <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/womic.svg</iconUrl>
     <docsUrl>https://wolicheng.com/womic/references.html</docsUrl>
     <bugTrackerUrl>https://wolicheng.com/womic/contact.html</bugTrackerUrl>
-    <releaseNotes>
-Client version: 6.4 Driver version: 2.1.0.0
-    </releaseNotes>
+    <releaseNotes>Client version: 6.4 Driver version: 2.1.0.0</releaseNotes>
     <dependencies>
       <dependency id="vcredist140" version="14.28.29913" />
     </dependencies>
