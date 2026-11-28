@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>hibernate-enable-or-disable</id>
-    <version>1.5.0</version>
+    <version>1.5.0.1</version>
     <title>Hibernate Enable or Disable</title>
     <authors>BlueLife, Velociraptor</authors>
     <owners>soredake</owners>
@@ -29,7 +29,7 @@ Hibernate Enable or Disable is a very simple portable freeware to disable or ena
 ## Notes
 
 * The package ships the portable version from the official Sordum download (both architectures), not an installer.
-* Changing hibernation settings requires administrator rights.
+* A Start Menu shortcut is created for all users; changing hibernation settings requires administrator rights.
 ]]></description>
     <tags>hibernate-enable-or-disable hibernate hibernation power admin utility freeware portable</tags>
     <releaseNotes>https://www.sordum.org/9502/hibernate-enable-or-disable-v1-5/</releaseNotes>

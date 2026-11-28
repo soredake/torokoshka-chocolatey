@@ -19,3 +19,7 @@ Install-ChocolateyZipPackage @packageArgs
 $exe = if ([Environment]::Is64BitOperatingSystem) { Join-Path $toolsDir 'Hibernate\Hibernate_x64.exe' } else { Join-Path $toolsDir 'Hibernate\Hibernate.exe' }
 
 Install-BinFile 'Hibernate' $exe
+
+# Create an all-users Start Menu shortcut (chocolatey installs elevated).
+$shortcut = Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\Hibernate Enable or Disable.lnk'
+Install-ChocolateyShortcut -ShortcutFilePath $shortcut -TargetPath $exe -WorkingDirectory (Split-Path $exe)
