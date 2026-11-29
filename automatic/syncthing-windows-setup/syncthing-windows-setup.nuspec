@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>syncthing-windows-setup</id>
+    <version>2.1.1</version>
+    <title>Syncthing Windows Setup</title>
+    <authors>Bill Stewart</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://github.com/Bill-Stewart/SyncthingWindowsSetup</projectUrl>
+    <projectSourceUrl>https://github.com/Bill-Stewart/SyncthingWindowsSetup</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/syncthing-windows-setup</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/syncthing-windows-setup.png</iconUrl>
+    <licenseUrl>https://github.com/Bill-Stewart/SyncthingWindowsSetup/blob/main/LICENSE</licenseUrl>
+    <docsUrl>https://github.com/Bill-Stewart/SyncthingWindowsSetup#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/Bill-Stewart/SyncthingWindowsSetup/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Installs Syncthing as a Windows service with firewall rule and automatic startup</summary>
+    <description><![CDATA[
+Syncthing Windows Setup is a lightweight yet full-featured Windows installer for the open-source [Syncthing](https://syncthing.net/) file-synchronization application.
+
+When installed for all users (which this package does), Setup:
+
+* Installs Syncthing as a Windows service with automatic startup
+* Creates a Windows firewall rule for Syncthing
+* Downloads the Syncthing binaries from the official GitHub releases during installation
+* Configures the Syncthing web GUI to only accept connections from the local system
+
+## Notes
+
+* This package wraps the Syncthing Windows Setup installer by Bill Stewart, which is a different installation model from the standalone `syncthing` package (which ships the plain binaries).
+* The installer runs Syncthing under a dedicated service account; see the project README for service account and folder permission considerations.
+* Uninstalling stops and removes the service, firewall rule and Syncthing files.
+]]></description>
+    <tags>syncthing-windows-setup syncthing sync file-sharing service backup foss</tags>
+    <releaseNotes>https://github.com/Bill-Stewart/SyncthingWindowsSetup/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
