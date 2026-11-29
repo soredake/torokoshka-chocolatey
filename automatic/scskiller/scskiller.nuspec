@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>scskiller</id>
+    <version>1.4.9</version>
+    <title>SCSKiller</title>
+    <authors>SCSKiller</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://scskiller.com</projectUrl>
+    <projectSourceUrl>https://github.com/BlueHeisenberg/SCSKiller</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/scskiller</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/scskiller.png</iconUrl>
+    <licenseUrl>https://github.com/BlueHeisenberg/SCSKiller/blob/main/LICENSE</licenseUrl>
+    <docsUrl>https://github.com/BlueHeisenberg/SCSKiller#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/BlueHeisenberg/SCSKiller/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Compiles your games' shaders ahead of time to kill compilation stutter</summary>
+    <description><![CDATA[
+SCSKiller compiles your games' shaders into your GPU driver's cache before you play, so the game doesn't stop to compile them mid-game. Free and open source, for Windows, NVIDIA and AMD.
+
+## Features
+
+* Builds game shaders ahead of time into the GPU driver's cache
+* Kills shader compilation stutter while playing
+* Supports NVIDIA and AMD GPUs
+* Works with Steam, GOG and other game libraries
+
+## Notes
+
+* The package installs the official setup version (per-user, Clowd.Squirrel based installer with its own Start Menu shortcut); the portable zip is also available upstream but is not packaged here.
+]]></description>
+    <tags>scskiller shaders gaming gpu nvidia amd stutter foss</tags>
+    <releaseNotes>https://github.com/BlueHeisenberg/SCSKiller/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
