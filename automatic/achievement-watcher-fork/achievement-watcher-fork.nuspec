@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>achievement-watcher-fork</id>
+    <version>2.0.32</version>
+    <title>Achievement Watcher (fork)</title>
+    <authors>xan105, darktakayanagi</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://github.com/darktakayanagi/Achievement-Watcher</projectUrl>
+    <projectSourceUrl>https://github.com/darktakayanagi/Achievement-Watcher</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/achievement-watcher-fork</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/achievement-watcher-fork.png</iconUrl>
+    <licenseUrl>https://github.com/darktakayanagi/Achievement-Watcher/blob/main/LICENSE</licenseUrl>
+    <docsUrl>https://github.com/darktakayanagi/Achievement-Watcher#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/darktakayanagi/Achievement-Watcher/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Achievement file parser with real-time notifications, screenshots and playtime tracking</summary>
+    <description><![CDATA[
+Achievement Watcher parses achievement files with real-time notification, automatic screenshot and playtime tracking. View every achievement earned on your PC whether it comes from Steam, a Steam emulator (Goldberg, Steam emu, SmartSteamEmu, ...) or any other DLL-based achievement solution.
+
+## Features
+
+* Real-time achievement notification with custom screenshot support
+* Playtime tracking
+* Parses Steam, Steam emulator and DLL-based achievements
+* Handles DRM-free and cracked games alike (offline parsing)
+* Web based user interface to browse your achievement database
+
+## Notes
+
+* The original project (xan105/Achievement-Watcher, last release 1.6.8 in 2022) is archived; this package tracks the actively maintained fork by darktakayanagi (2.x). The existing `achievement-watcher` Chocolatey package covers the original 1.6.8 release.
+* This package installs the official setup version (electron-builder NSIS installer, per-user).
+]]></description>
+    <tags>achievement-watcher achievements steam gaming notifications screenshots foss</tags>
+    <releaseNotes>https://github.com/darktakayanagi/Achievement-Watcher/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
