@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>hydra-launcher</id>
-    <version>4.4.1</version>
+    <version>4.4.2</version>
     <title>Hydra Launcher</title>
     <authors>Hydra Launcher</authors>
     <owners>soredake</owners>
@@ -16,24 +16,16 @@
     <bugTrackerUrl>https://github.com/hydralauncher/hydra/issues</bugTrackerUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <summary>Open-source game launcher with an embedded BitTorrent client</summary>
-    <description><![CDATA[
-Hydra Launcher is an open-source gaming platform created to be the single tool that you need. It is a game launcher with its own embedded BitTorrent client and a self-managed repack scraper.
+    <description><![CDATA[Open-source game launcher with its own embedded BitTorrent client and a self-managed repack scraper.
 
-## Features
+This package installs the **setup (installer) version**, not the portable one.
 
-* Own embedded BitTorrent client
-* Self-managed repack scraper for games
-* Cross-platform (Windows and Linux)
-* Cloud save sync
-* Achievements tracker for Steam, Epic, GOG, PlayStation, Retroachievements and Ruffle
-* Auto-update and cross-platform cloud save using BitTorrent
+**Note**: a package for the same software already exists on the Chocolatey Community Repository as [`hydralauncher`](https://community.chocolatey.org/packages/hydralauncher) (maintained by the official project) and [`hydra-launcher`](https://community.chocolatey.org/packages/hydra-launcher) (stale). This package is maintained in this repository only and is not published to the Chocolatey Community Repository, to avoid a duplicate.
 
-## Notes
-
-* This package installs the Windows setup version of Hydra Launcher (not the portable version).
+Fulfills [chocolatey-community/chocolatey-package-requests#1532](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1532).
 ]]></description>
     <tags>hydra-launcher games launcher gaming torrent bittorrent foss cross-platform</tags>
-    <releaseNotes>https://github.com/hydralauncher/hydra/releases/tag/v4.4.1</releaseNotes>
+    <releaseNotes>https://github.com/hydralauncher/hydra/releases/tag/v4.4.2</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />
