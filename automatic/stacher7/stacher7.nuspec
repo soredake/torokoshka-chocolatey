@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>stacher7</id>
+    <version>7.1.13</version>
+    <title>Stacher 7</title>
+    <authors>Hexotic Software LLC</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://stacher.io/</projectUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/stacher7</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/stacher7.png</iconUrl>
+    <docsUrl>https://stacher.io/</docsUrl>
+    <bugTrackerUrl>https://www.reddit.com/r/stacherio/</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Modern cross-platform GUI for yt-dlp</summary>
+    <description><![CDATA[Modern cross-platform GUI for [yt-dlp](https://github.com/yt-dlp/yt-dlp).
+
+This package installs the per-user Squirrel installer, which places Stacher in `%LOCALAPPDATA%\Stacher7`.
+
+Fulfills [chocolatey-community/chocolatey-package-requests#1637](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1637).
+]]></description>
+    <tags>stacher7 utility freeware cross-platform yt-dlp youtube-dl gui downloader video audio</tags>
+    <releaseNotes>https://changelog.stacher.io/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
