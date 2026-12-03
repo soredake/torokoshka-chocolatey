@@ -11,15 +11,22 @@
 
 ## Packages
 
-All packages below were pushed to the Chocolatey Community Repository and are currently awaiting moderation (2026-11-28). Each fulfills a package request from the [package requests repository](https://github.com/chocolatey-community/chocolatey-package-requests).
+The packages below fulfill requests from the [package requests repository](https://github.com/chocolatey-community/chocolatey-package-requests). Availability was checked on 2026-12-03.
 
-| Package | Chocolatey.org | Request (RFP) |
-|---|---|---|
-| dploy | https://community.chocolatey.org/packages/dploy | [#1103](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1103) |
-| womic | https://community.chocolatey.org/packages/womic | [#1363](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1363) |
-| night-light | https://community.chocolatey.org/packages/night-light | [#1531](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1531) |
-| internetarchive | https://community.chocolatey.org/packages/internetarchive | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
-| lswitch | https://community.chocolatey.org/packages/lswitch | [#1081](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1081) |
+| Package | Chocolatey.org | Status | Request (RFP) |
+|---|---|---|---|
+| achievement-watcher-fork | [Package](https://community.chocolatey.org/packages/achievement-watcher-fork) | Available | [#1664](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1664) |
+| dploy | [Package](https://community.chocolatey.org/packages/dploy) | Available | [#1103](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1103) |
+| hibernate-enable-or-disable | [Package](https://community.chocolatey.org/packages/hibernate-enable-or-disable) | Available | [#1540](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1540) |
+| hydra-launcher | Not published; duplicate package already exists | — | [#1532](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1532) |
+| internetarchive | [Package](https://community.chocolatey.org/packages/internetarchive) | Available | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
+| lswitch | [Package](https://community.chocolatey.org/packages/lswitch) | Available | [#1081](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1081) |
+| night-light | [Package](https://community.chocolatey.org/packages/night-light) | Available | [#1531](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1531) |
+| run-hidden | [Package](https://community.chocolatey.org/packages/run-hidden) | Available | [#1529](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1529) |
+| scskiller | [Package](https://community.chocolatey.org/packages/scskiller) | Available | [#1683](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1683) |
+| stacher7 | [Package](https://community.chocolatey.org/packages/stacher7) | Available | [#1637](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1637) |
+| syncthing-windows-setup | [Package](https://community.chocolatey.org/packages/syncthing-windows-setup) | Available | [#1415](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1415) |
+| womic | [Package](https://community.chocolatey.org/packages/womic) | Available | [#1363](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1363) |
 
 ## Chocolatey Packages Template
 
