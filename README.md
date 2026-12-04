@@ -11,7 +11,7 @@
 
 ## Packages
 
-The packages below fulfill requests from the [package requests repository](https://github.com/chocolatey-community/chocolatey-package-requests). Availability was checked on 2026-12-03.
+The packages below fulfill requests from the [package requests repository](https://github.com/chocolatey-community/chocolatey-package-requests). Availability was checked on 2026-12-04.
 
 | Package | Chocolatey.org | Status | Request (RFP) |
 |---|---|---|---|
@@ -26,6 +26,7 @@ The packages below fulfill requests from the [package requests repository](https
 | scskiller | [Package](https://community.chocolatey.org/packages/scskiller) | Available | [#1683](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1683) |
 | stacher7 | [Package](https://community.chocolatey.org/packages/stacher7) | Available | [#1637](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1637) |
 | syncthing-windows-setup | [Package](https://community.chocolatey.org/packages/syncthing-windows-setup) | Available | [#1415](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1415) |
+| vitetris | [Package](https://community.chocolatey.org/packages/vitetris) | Awaiting moderation | — |
 | womic | [Package](https://community.chocolatey.org/packages/womic) | Available | [#1363](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1363) |
 
 ## Chocolatey Packages Template
