@@ -17,3 +17,6 @@ Additionally, before creating, modifying, or reviewing any package, you are requ
 - `Get-RemoteFiles -Purge` renames the download to `<name>_x32.zip`, so install globs must match that name (for example `vitetris-*win*.zip`).
 - Embedded installers under `automatic/*/tools/*.zip` are gitignored and downloaded at update time — never commit them.
 - When testing shimmed console apps, stop the real child process, not just the shim: `choco uninstall` fails with "Access to the path ... is denied" while it is running.
+- Electron-builder NSIS uninstallers only stay silent when `/S` is the FIRST argument. `'/currentuser /S'` pops the "Are you sure you want to uninstall?" dialog and hangs `choco uninstall`; build the argument list as `@('/S')` plus any mode switch.
+- One-click NSIS installers that ignore `/allusers` install per-user: keep `silentArgs = '/S'`, do not pass `/allusers`, and note the per-user behaviour in the description.
+- Uninstaller runs can leave an empty install folder behind — remove it in `chocolateyUninstall.ps1` after the uninstaller exits.
