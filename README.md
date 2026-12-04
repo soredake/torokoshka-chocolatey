@@ -23,7 +23,7 @@ The packages below fulfill requests from the [package requests repository](https
 | internetarchive | [Package](https://community.chocolatey.org/packages/internetarchive) | Available | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
 | lswitch | [Package](https://community.chocolatey.org/packages/lswitch) | Available | [#1081](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1081) |
 | night-light | [Package](https://community.chocolatey.org/packages/night-light) | Available | [#1531](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1531) |
-| run-hidden | [Package](https://community.chocolatey.org/packages/run-hidden) | Available | [#1529](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1529) |
+| run-hidden | [Package](https://community.chocolatey.org/packages/run-hidden) | Rejected by antiviruses | [#1529](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1529) |
 | scskiller | [Package](https://community.chocolatey.org/packages/scskiller) | Available | [#1683](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1683) |
 | stacher7 | [Package](https://community.chocolatey.org/packages/stacher7) | Available | [#1637](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1637) |
 | syncthing-windows-setup | [Package](https://community.chocolatey.org/packages/syncthing-windows-setup) | Available | [#1415](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1415) |
