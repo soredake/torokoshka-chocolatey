@@ -17,6 +17,7 @@ The packages below fulfill requests from the [package requests repository](https
 |---|---|---|---|
 | achievement-watcher-fork | [Package](https://community.chocolatey.org/packages/achievement-watcher-fork) | Available | [#1664](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1664) |
 | dploy | [Package](https://community.chocolatey.org/packages/dploy) | Available | [#1103](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1103) |
+| freebuff | [Package](https://community.chocolatey.org/packages/freebuff) | Awaiting moderation | - |
 | hibernate-enable-or-disable | [Package](https://community.chocolatey.org/packages/hibernate-enable-or-disable) | Available | [#1540](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1540) |
 | hydra-launcher | Not published; duplicate package already exists | — | [#1532](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1532) |
 | internetarchive | [Package](https://community.chocolatey.org/packages/internetarchive) | Available | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
