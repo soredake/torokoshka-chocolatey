@@ -9,3 +9,11 @@ Additionally, before creating, modifying, or reviewing any package, you are requ
 - **Package Creation Documentation**: [https://docs.chocolatey.org/en-us/create/](https://docs.chocolatey.org/en-us/create/)
 
 **Do not guess or assume conventions. Always refer to the linked documentation above.**
+
+## Packaging Notes
+
+- First build of a new package: `update -Force` without a version appends today's date (`0.57` becomes `0.57.0.20261204`). Set `$global:au_Version` to the release version to keep it (`0.57` packs to `vitetris.0.57.0.nupkg`).
+- In `au_SearchReplace` patterns written as PowerShell double-quoted strings, escape the regex `$` as `` `$ `` (for example ``(\`$checksum\s*=\s*)``). Otherwise PowerShell interpolates it away and the pattern silently never matches.
+- `Get-RemoteFiles -Purge` renames the download to `<name>_x32.zip`, so install globs must match that name (for example `vitetris-*win*.zip`).
+- Embedded installers under `automatic/*/tools/*.zip` are gitignored and downloaded at update time — never commit them.
+- When testing shimmed console apps, stop the real child process, not just the shim: `choco uninstall` fails with "Access to the path ... is denied" while it is running.
