@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>freebuff</id>
+    <version>0.0.209</version>
+    <title>Freebuff</title>
+    <authors>Freebuff, Inc.</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://freebuff.com/</projectUrl>
+    <projectSourceUrl>https://github.com/CodebuffAI/freebuff</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/freebuff</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/freebuff.png</iconUrl>
+    <licenseUrl>https://freebuff.com/terms-of-service</licenseUrl>
+    <docsUrl>https://github.com/CodebuffAI/freebuff#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/CodebuffAI/freebuff/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>The 100% free coding agent</summary>
+    <description><![CDATA[Freebuff is a free AI coding agent for desktop. It runs parallel agents locally in isolated workspaces, using a curated catalog of models with no subscription, credits, or API key required.
+
+Agents gather codebase context, implement changes, run commands and review the result, and can browse documentation or a running app in a real browser. Freebuff Desktop can also run local Claude Code and Codex agents.
+
+## Features
+
+- Parallel agents running in isolated local workspaces
+- Agents gather codebase context, implement changes, run commands and review the result
+- Can browse documentation or a running app in a real browser
+- Runs local Claude Code and Codex agents
+- No subscription, credits or API key required
+
+## Notes
+
+- Installs for the user running the install; the vendor installer has no machine-wide mode
+- The application updates itself in place
+]]></description>
+    <tags>freebuff programming freeware cross-platform ai coding agent developer assistant</tags>
+    <releaseNotes>https://github.com/CodebuffAI/codebuff-community/releases/tag/freebuff-desktop-v0.0.209</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
