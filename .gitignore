@@ -29,3 +29,4 @@ Update-AUPackages.md
 
 # embedded installers are downloaded at update time, never committed
 automatic/*/tools/*.exe
+automatic/*/tools/*.zip

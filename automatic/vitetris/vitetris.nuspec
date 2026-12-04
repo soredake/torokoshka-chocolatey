@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>vitetris</id>
+    <version>0.57</version>
+    <title>Vitetris</title>
+    <authors>Victor Geraldsson</authors>
+    <owners>soredake</owners>
+    <projectUrl>https://victornils.net/tetris/</projectUrl>
+    <projectSourceUrl>https://github.com/vicgeralds/vitetris</projectSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/vitetris</packageSourceUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/soredake/torokoshka-chocolatey@master/icons/vitetris.png</iconUrl>
+    <licenseUrl>https://github.com/vicgeralds/vitetris/blob/master/licence.txt</licenseUrl>
+    <docsUrl>https://github.com/vicgeralds/vitetris/blob/master/README</docsUrl>
+    <bugTrackerUrl>https://github.com/vicgeralds/vitetris/issues</bugTrackerUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Terminal-based Tetris clone with ASCII graphics</summary>
+    <description><![CDATA[Vitetris is a terminal-based Tetris clone by Victor Geraldsson. Gameplay is much like the early Tetris games by Nintendo.
+
+## Features
+
+- Configurable keys
+- Highscore table
+- Two-player mode with garbage
+- Network play
+- Joystick (gamepad) support on Linux or with Allegro
+
+## Notes
+
+- `tetris` is the console build; `tetrisal` is the Allegro build recommended by upstream on Windows.
+- The upstream Windows release is a portable ZIP; this package embeds it and shims both executables.
+]]></description>
+    <tags>vitetris games foss cross-platform tetris ascii console terminal network multiplayer</tags>
+    <releaseNotes>https://github.com/vicgeralds/vitetris/blob/master/changes.txt</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+    <file src="legal\**" target="legal" />
+  </files>
+</package>
