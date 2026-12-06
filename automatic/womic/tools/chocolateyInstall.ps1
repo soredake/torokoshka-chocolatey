@@ -1,19 +1,20 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
-$toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$filePath = Get-Item $toolsDir\*_x32.exe
+$url      = 'https://wolicheng.com/womic/downloads/WOMicClientSetup6.4.exe'
+$checksum = '3e246a963e247f07c0c6ac01c2eb3989715f8a15f93491886107aacf89497f32'
 
 $packageArgs = @{
   packageName    = 'womic'
-  fileType       = 'exe'
   softwareName   = 'WO Mic*'
-  file           = $filePath
+  fileType       = 'exe'
+  url            = $url
+  checksum       = $checksum
+  checksumType   = 'sha256'
   silentArgs     = '/S'
   validExitCodes = @(0)
 }
 
-Install-ChocolateyInstallPackage @packageArgs
-Remove-Item $toolsDir\*.exe -ea 0 -force
+Install-ChocolateyPackage @packageArgs
 
 $installLocation = Get-AppInstallLocation $packageArgs.softwareName
 if (!$installLocation)  { Write-Warning "Can't find WO Mic install location"; return }

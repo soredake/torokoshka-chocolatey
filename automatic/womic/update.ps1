@@ -1,23 +1,23 @@
-Import-Module Chocolatey-AU
+﻿Import-Module Chocolatey-AU
 
 $releases = 'https://wolicheng.com/womic/download.html'
 
 function global:au_SearchReplace {
   @{
-    ".\legal\VERIFICATION.txt" = @{
-      "(?i)(^\s*32-Bit:\s*).*"     = "`${1} $($Latest.URL32)"
-      "(?i)(^\s*checksum32:\s*).*" = "`${1} $($Latest.Checksum32)"
+    'tools\chocolateyInstall.ps1' = @{
+      "(?i)^(\s*\`$url\s*=\s*)'.*'"      = "`$1'$($Latest.URL32)'"
+      "(?i)^(\s*\`$checksum\s*=\s*)'.*'" = "`$1'$($Latest.Checksum32)'"
     }
-    ".\womic.nuspec" = @{
-      "(\<version\>)[^\<]+(\</version\>)" = "`${1}$($Latest.Version)`${2}"
-      "(\<releaseNotes\>)[^\<]+(\</releaseNotes\>)" = "`${1}$($Latest.ReleaseNotes)`${2}"
+    '.\legal\VERIFICATION.txt' = @{
+      '(?i)(^\s*32-Bit:\s*).*'     = "`${1} $($Latest.URL32)"
+      '(?i)(^\s*checksum32:\s*).*' = "`${1} $($Latest.Checksum32)"
+    }
+    '.\womic.nuspec' = @{
+      '(\<version\>)[^\<]+(\</version\>)'          = "`${1}$($Latest.Version)`${2}"
+      '(\<releaseNotes\>)[^\<]+(\</releaseNotes\>)' = "`${1}$($Latest.ReleaseNotes)`${2}"
     }
   }
 }
-
-# The installer is embedded in the package: download it into tools/ where
-# chocolateyInstall.ps1 picks it up via the *_x32.exe glob.
-function global:au_BeforeUpdate { Get-RemoteFiles -Purge }
 
 function global:au_GetLatest {
   $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
@@ -32,8 +32,6 @@ function global:au_GetLatest {
   # The download URL - construct from version
   $url32 = "https://wolicheng.com/womic/downloads/WOMicClientSetup$version.exe"
 
-  # The checksum is computed by Get-RemoteFiles in au_BeforeUpdate, which
-  # downloads the installer into tools/ for embedding and hashes it (sha256).
   return @{
     Version      = $version
     URL32        = $url32
@@ -41,4 +39,4 @@ function global:au_GetLatest {
   }
 }
 
-update -NoCheckUrl -ChecksumFor none
+update -ChecksumFor 32
