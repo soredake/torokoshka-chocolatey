@@ -1,7 +1,7 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/BlueHeisenberg/SCSKiller/releases/download/v1.4.9/SCSKiller-Setup.exe'
-$checksum64 = '44f24c90d623fc358953d60fe2e03bff173beea1ca1be2dd6dfef11c726528bb'
+$url64      = 'https://github.com/BlueHeisenberg/SCSKiller/releases/download/v1.4.11/SCSKiller-Setup.exe'
+$checksum64 = '5e72092288e6b6b9283a394561603eef603efa0f1ac62703a1287166aa8ba375'
 
 $packageArgs = @{
   packageName    = 'scskiller'
