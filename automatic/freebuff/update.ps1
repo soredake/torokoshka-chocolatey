@@ -10,6 +10,10 @@ function global:au_SearchReplace {
     }
 }
 
+function global:au_AfterUpdate {
+    Set-DescriptionFromReadme -Package $args[0] -SkipFirst 2
+}
+
 function global:au_GetLatest {
     $updateUrl = 'https://freebuff.com/api/desktop/download/windows'
 

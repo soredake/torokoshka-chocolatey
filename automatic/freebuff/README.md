@@ -16,3 +16,7 @@ Agents gather codebase context, implement changes, run commands and review the r
 
 - Installs for the user running the install; the vendor installer has no machine-wide mode
 - The application updates itself in place
+- Shows ads in the app; free access is supported by advertising
+- Some models and features may use your prompt and project content for AI training, and that data may be shared, licensed or sold for AI training and research
+
+**Privacy:** the vendor states that the app is ad-supported and that some models and features collect prompt and project data for AI training, which may be shared or sold to third parties. See the vendor's [Privacy Policy](https://freebuff.com/privacy-policy) and [Terms of Service](https://freebuff.com/terms-of-service) for details. Review them before using the app with private or confidential code.
