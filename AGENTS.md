@@ -20,3 +20,6 @@ Additionally, before creating, modifying, or reviewing any package, you are requ
 - Electron-builder NSIS uninstallers only stay silent when `/S` is the FIRST argument. `'/currentuser /S'` pops the "Are you sure you want to uninstall?" dialog and hangs `choco uninstall`; build the argument list as `@('/S')` plus any mode switch.
 - One-click NSIS installers that ignore `/allusers` install per-user: keep `silentArgs = '/S'`, do not pass `/allusers`, and note the per-user behaviour in the description.
 - Uninstaller runs can leave an empty install folder behind — remove it in `chocolateyUninstall.ps1` after the uninstaller exits.
+- A moderation note asking for a description change is only satisfied by re-pushing the SAME version ("make the required changes and resubmit the exact same version"). Repack with `choco pack <id>.nuspec --version <ver>` and push it; an AU run would publish the newest version instead and never resubmit the flagged one.
+- `<description>` is generated from `README.md` by `Set-DescriptionFromReadme`, so edit `README.md` and regenerate — hand-editing only the nuspec loses the change on the next update.
+- A `403 (Forbidden)` from `push.chocolatey.org` in CI while other packages in the same run push fine means the `CHOCO_API_KEY` repository secret lacks ownership of those package IDs; replace the secret rather than changing the workflow.
