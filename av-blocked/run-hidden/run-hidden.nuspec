@@ -9,7 +9,7 @@
     <owners>soredake</owners>
     <projectUrl>https://github.com/stax76/run-hidden</projectUrl>
     <projectSourceUrl>https://github.com/stax76/run-hidden</projectSourceUrl>
-    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/automatic/run-hidden</packageSourceUrl>
+    <packageSourceUrl>https://github.com/soredake/torokoshka-chocolatey/tree/master/av-blocked/run-hidden</packageSourceUrl>
     <licenseUrl>https://github.com/stax76/run-hidden/blob/master/License.txt</licenseUrl>
     <docsUrl>https://github.com/stax76/run-hidden/blob/master/Readme.md</docsUrl>
     <bugTrackerUrl>https://github.com/stax76/run-hidden/issues</bugTrackerUrl>
