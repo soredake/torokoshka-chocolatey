@@ -13,7 +13,7 @@ The packages below fulfill requests from the [package requests repository](https
 | dploy | [Package](https://community.chocolatey.org/packages/dploy) | Available | [#1103](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1103) |
 | freebuff | [Package](https://community.chocolatey.org/packages/freebuff) | Available | — |
 | hibernate-enable-or-disable | [Package](https://community.chocolatey.org/packages/hibernate-enable-or-disable) | Available | [#1540](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1540) |
-| hydra-launcher | Not published; duplicate package already exists | — | [#1532](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1532) |
+| hydra-launcher | [Package](https://community.chocolatey.org/packages/hydra-launcher) | Awaiting moderation | [#1532](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1532) |
 | internetarchive | [Package](https://community.chocolatey.org/packages/internetarchive) | Available | [#1074](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1074) |
 | lswitch | [Package](https://community.chocolatey.org/packages/lswitch) | Available | [#1081](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1081) |
 | night-light | [Package](https://community.chocolatey.org/packages/night-light) | Available | [#1531](https://github.com/chocolatey-community/chocolatey-package-requests/issues/1531) |

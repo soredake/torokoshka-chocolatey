@@ -7,7 +7,14 @@ function global:au_SearchReplace {
             "(?i)(^\s*(\$)url64\s*=\s*)('.*')"      = "`$1'$($Latest.URL64)'"
             "(?i)(^\s*(\$)checksum64\s*=\s*)('.*')" = "`$1'$($Latest.Checksum64)'"
         }
+        '.\hydra-launcher.nuspec' = @{
+            "(?i)(\<releaseNotes\>)[^\<]+(\</releaseNotes\>)" = "`${1}$($Latest.ReleaseNotes)`${2}"
+        }
     }
+}
+
+function global:au_AfterUpdate {
+    Set-DescriptionFromReadme -Package $args[0] -SkipFirst 2
 }
 
 function global:au_GetLatest {
@@ -19,8 +26,9 @@ function global:au_GetLatest {
     $version = $release.tag_name -replace '^v'
 
     return @{
-        URL64   = $asset.browser_download_url
-        Version = $version
+        URL64        = $asset.browser_download_url
+        Version      = $version
+        ReleaseNotes = "https://github.com/hydralauncher/hydra/releases/tag/v$version"
     }
 }
 

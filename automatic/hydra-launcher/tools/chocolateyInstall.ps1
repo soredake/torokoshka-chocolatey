@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/hydralauncher/hydra/releases/download/v4.4.2/hydralauncher-4.4.2-setup.exe'
-$checksum64 = '314b137fb8c8d81000f7e2d02e5a7912e065a1bf43feb4ccd1280dab33148296'
+$url64      = 'https://github.com/hydralauncher/hydra/releases/download/v4.4.3/hydralauncher-4.4.3-setup.exe'
+$checksum64 = '4e915ea59955ce86aeb2cbac5e61721ae3a02c4bc99e2e935a82280882f6f453'
 
 $packageArgs = @{
   packageName    = 'hydra-launcher'
